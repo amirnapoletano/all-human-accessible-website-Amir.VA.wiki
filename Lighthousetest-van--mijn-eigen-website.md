@@ -11,6 +11,7 @@ Ik heb koppjes van h3 naar h2 veranderd
 
 Contrastratio opgelost en headings in oorde gezet
 
-![Uploading image.png…]()
+<img width="1537" alt="image" src="https://user-images.githubusercontent.com/81859699/204249704-6d262b3f-8c17-467c-b5d6-dfa916812ec9.png">
+
 
 

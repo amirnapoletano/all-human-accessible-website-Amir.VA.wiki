@@ -8,3 +8,9 @@ Het contrast was niet genoeg en ik heb het aangepast
 De hiërarchie was verkeerd ingesteld
 Ik heb koppjes van h3 naar h2 veranderd
 <img width="749" alt="image" src="https://user-images.githubusercontent.com/81859699/203807110-5249c47d-a701-4986-b72d-8ddce6e875fc.png">
+
+Contrastratio opgelost en headings in oorde gezet
+
+![Uploading image.png…]()
+
+
